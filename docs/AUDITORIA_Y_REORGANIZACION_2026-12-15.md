@@ -80,7 +80,7 @@ Los porcentajes de clase son sobre el área con datos. La clase «sin color» qu
 
 - Se creó `docs/` con todos los entregables del equipo:
   - `AUDITORIA_Y_REORGANIZACION_2026-12-15.md` (este archivo).
-  - `Bitacora de trabajo.docx` y `.pdf`: exportadas de Google Docs con los días 3 (24 nov), 4 (27 nov) y 5 (3 dic) agregados.
+  - `Bitacora de trabajo.docx` y `.pdf`: exportadas de Google Docs con los días 3 (24 nov), 4 (27 nov) y 5 (3 dic) agregados; los días 3 y 5 siguen lo que registra `Diario de trabajo`.
   - `Comic.png` y `Comic.pdf`.
   - `diagrama_flujo_pipeline.png` y `.pdf`.
   - `Informe de trabajo PDI.docx` y `.pdf`.
