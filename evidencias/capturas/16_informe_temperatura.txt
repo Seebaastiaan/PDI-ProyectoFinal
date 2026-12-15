@@ -1,0 +1,14 @@
+Periodo analizado: 2021 → 2025  (5 imágenes)
+Escala de temperatura supuesta: 15 °C (azul) a 45 °C (rojo)
+
+• Temperatura media estimada: 36.85 °C → 37.44 °C  (Δ = +0.60 °C)
+• Ritmo de cambio: +0.149 °C por año  (+1.49 °C por década)
+• Zona caliente (IST): 66.20 % → 72.54 %  (Δ = +6.34 puntos porcentuales)
+• Superficie caliente: 30,588,200.00 ha → 34,759,000.00 ha  (Δ = +4,170,800.00 ha)
+• Clase dominante: IST → IST
+
+CONCLUSIÓN
+La temperatura superficial media AUMENTÓ entre 2021 y 2025 (+0.60 °C).
+La superficie clasificada como caliente creció 6.3 puntos porcentuales, lo que indica una expansión de zonas con mayor temperatura (posible pérdida de vegetación o urbanización).
+
+Nota: los valores son ESTIMADOS a partir de la escala de color. Cada nivel se representa por la temperatura de su punto medio, así que la precisión depende del número de niveles y de que T mín / T máx coincidan con la barra de color del mapa original.
