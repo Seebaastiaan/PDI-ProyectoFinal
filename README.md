@@ -33,6 +33,12 @@ PDI-ProyectoFinal/
 │   ├── LEEME.md                   manual técnico del método
 │   ├── Detección de Impactos … PDI.pdf  (+ versión «con imágenes»)  presentación final
 │   └── imagenes_presentacion/     imágenes con resultados reales para la presentación y su script
+├── docs/                      ← entregables del equipo
+│   ├── AUDITORIA_Y_REORGANIZACION_2026-12-15.md   auditoría del código, pruebas y hallazgos
+│   ├── Bitacora de trabajo.docx / .pdf            bitácora diaria (días 1 a 5)
+│   ├── Comic.png / .pdf                           cómic del proyecto
+│   ├── diagrama_flujo_pipeline.png / .pdf         diagrama de flujo del pipeline de la app
+│   └── Informe de trabajo PDI.docx / .pdf         informe final
 ├── prompts/                   ← un .md por prompt: texto, pipeline, resultado y feedback
 │   ├── README.md                  índice y flujo general
 │   ├── 01-04_planeacion_*.md      prompts de planeación (diario, 24 nov)
@@ -53,6 +59,7 @@ PDI-ProyectoFinal/
 |---|---|---|
 | `FinalApp/` | El código de la aplicación, los mapas de entrada, la presentación y la documentación técnica (`LEEME.md`, `PROMPTS.md`). | Junta todo lo necesario para **ejecutar** el proyecto. El código está separado en módulos de **cálculo** (`niveles_color.py`, sin Tkinter) y de **interfaz** (`visualizador_*.py`, `tema.py`). Así el método se puede probar y reutilizar sin abrir ventanas, y se puede agregar una pestaña nueva con una sola línea en `main.py`. |
 | `FinalApp/imagenes_presentacion/` | Las imágenes `diapositiva_N.png` y `generar_imagenes.py`. | Las figuras de la presentación se generan con los resultados reales de `niveles_color.py`, no se dibujan a mano. |
+| `docs/` | La auditoría y reorganización, la bitácora de trabajo, el cómic, el diagrama de flujo del pipeline y el informe de trabajo, en formato editable y en PDF. | Junta los **entregables** del curso en un solo lugar, separados del código. Las figuras y tablas del informe se calcularon con las funciones de `niveles_color.py` sobre los cinco mapas. |
 | `prompts/` | Un archivo por prompt, con el texto literal, el pipeline, cómo se refleja en el proyecto y el feedback que corrigió el resultado de la IA. | Documenta **cómo se construyó** el proyecto con IA. Cada archivo registra qué se pidió, qué salió y qué hubo que corregir, según el diario de trabajo y la documentación del repo. |
 | `prompts/evidencias/` | `verificar_criterios.py` y `salida_verificacion.txt`. | Comprueba con números, sobre el código final, los criterios de aceptación escritos en los prompts. Resultado: 11 de 15 se cumplen; las 4 fallas están explicadas en los archivos 10 y 15. |
 | `evidencias/` | Las capturas paso a paso de la segmentación y de la aplicación funcionando. | Muestra **qué hace el método** en cada etapa: composición sobre negro → mediana → HSV → posición en la escala → niveles → máscaras → segmentación → medición → comparación entre años. Las imágenes se pueden regenerar con los scripts. |
