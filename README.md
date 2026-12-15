@@ -1,5 +1,10 @@
 # Detección de impactos del cambio climático mediante PDI
 
+> **Nota sobre las fechas:** el proyecto se desarrolló del 21 de noviembre al 4 de diciembre de 2026 en esta [carpeta de Google Drive](https://drive.google.com/drive/folders/1xGUZl7JE4DUMli5XO5jQC2pwigY8-eMk?usp=sharing)
+> y se migró a este repositorio el 15 de diciembre de 2026, por eso los commits tienen esa fecha.
+> La versión final de la app es del 4 de diciembre (`Final.zip`, idéntica a `FinalApp/`); el trabajo por día está en `docs/Bitacora de trabajo.pdf`.
+> La auditoría, el diagrama y el informe de `docs/` se terminaron el 15 de diciembre.
+
 Proyecto final de **Procesamiento Digital de Imágenes** · IPN · ESCOM · grupo 4BM2 · Docente: María Elena Cruz Meza.
 
 Es una aplicación en Python (Tkinter, OpenCV, NumPy, Pillow, Matplotlib) que convierte mapas térmicos satelitales en pseudocolor en medidas por año: píxeles, %, hectáreas y °C estimados. Con esas medidas compara cómo cambió la zona entre años. El método central es la **segmentación por niveles de color**: el tono (H en HSV) de cada píxel indica en qué parte de la escala azul → rojo está, y esa escala se divide en N niveles agrupados en tres clases: TWI (humedad), TVI (vegetación) e IST (zonas calientes).
