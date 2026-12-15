@@ -7,7 +7,7 @@ pip install pillow numpy opencv-python matplotlib
 python main.py
 ```
 
-Se abren dos ventanas conectadas. Desde cualquiera se puede mandar el resultado a la otra con **Enviar**.
+Se abre una ventana con tres pestañas conectadas (PDI, Niveles de color y Comparación). Desde cualquiera se puede mandar el resultado a otra con **Enviar**.
 
 ## Archivos
 

@@ -1,0 +1,27 @@
+Imagen: Temperatura_Golfo_2021.png · 900×1100 px · píxeles con alfa < 255: 1.03 %
+Mediana 3×3: cambió el color de 39.07 % de los píxeles
+Sin máscaras, el negro (H=0°) cae en el nivel 7 (rojo): 100.0 % de los píxeles oscuros
+Fondo (V < 40): 53.33 % · Sin color (S < 60): 0.000 %
+analizar() tardó 9.4 ms · etiquetas paso a paso == res['etiquetas']: True
+Conservación del área: Σ A_i + fondo + sin color = 990000 = W·H = 990000: True
+
+Medición 2021 (R = 1000 m → 100 ha/píxel)
+Nivel Clase    Píxeles     Hectáreas  % imagen   % datos
+1     TWI         6267       626,700      0.63      1.36
+2     TWI         4120       412,000      0.42      0.89
+3     TVI        16481     1,648,100      1.66      3.57
+4     TVI        39373     3,937,300      3.98      8.52
+5     TVI        89948     8,994,800      9.09     19.47
+6     IST       225915    22,591,500     22.82     48.89
+7     IST        79967     7,996,700      8.08     17.31
+Área con datos: 462071 px = 46,207,100 ha · fondo 527929 px · sin color 0 px
+
+Error del fondo negro (2021): sin máscaras T media = 40.05 °C (IST 84.2 %); con máscaras T media = 36.85 °C (IST 66.2 %)
+
+Comparación 2021-2025:
+  2021: T media 36.85 °C · IST 66.20 % · 30,588,200 ha
+  2022: T media 36.74 °C · IST 65.27 % · 31,360,700 ha
+  2023: T media 38.24 °C · IST 77.48 % · 37,368,600 ha
+  2024: T media 38.05 °C · IST 76.21 % · 36,824,200 ha
+  2025: T media 37.44 °C · IST 72.54 % · 34,759,000 ha
+  ΔT = +0.60 °C · Δ IST = +6.34 pp · Δ ha = +4,170,800 ha
